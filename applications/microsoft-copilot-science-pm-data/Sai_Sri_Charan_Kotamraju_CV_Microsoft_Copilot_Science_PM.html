@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sai Sri Charan Kotamraju — Product Manager, GitHub Copilot Science CV</title>
+<style>
+  @page { size: A4; margin: 9mm 10mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1c2530;
+    background: #eef1f5;
+    font-size: 11.2px;
+    line-height: 1.3;
+  }
+  .page {
+    max-width: 900px;
+    margin: 24px auto;
+    background: #ffffff;
+    box-shadow: 0 2px 18px rgba(0,0,0,0.12);
+    padding: 22px 32px 26px;
+  }
+  h1 { margin: 0 0 3px; font-size: 25px; letter-spacing: 0.5px; color: #16324f; }
+  .tagline { color: #2f6690; font-weight: 600; font-size: 11.5px; margin-bottom: 3px; }
+  .contact { font-size: 10.5px; color: #45535f; margin-bottom: 6px; }
+  .contact a { color: #2f6690; text-decoration: none; }
+  hr.rule { border: none; border-top: 2px solid #16324f; margin: 0 0 7px; }
+  h2 {
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #16324f;
+    border-bottom: 1px solid #cdd6de;
+    padding-bottom: 2px;
+    margin: 8px 0 4px;
+  }
+  h2:first-of-type { margin-top: 0; }
+  p.summary { margin: 0; text-align: justify; color: #2a333d; }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin: 6px 0 1px;
+  }
+  .stat {
+    border: 1px solid #d8dfe6;
+    border-radius: 6px;
+    text-align: center;
+    padding: 5px 4px;
+    background: #f7f9fb;
+  }
+  .stat .num { font-size: 16px; font-weight: 700; color: #16324f; }
+  .stat .label { font-size: 8.8px; color: #5b6875; margin-top: 1px; line-height: 1.2; }
+
+  .role { margin-bottom: 5px; }
+  .role-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+  .role-title { font-weight: 700; color: #16324f; font-size: 12.5px; }
+  .role-org { font-weight: 600; color: #2f6690; font-size: 11.5px; }
+  .role-dates { font-size: 10.5px; color: #6b7885; white-space: nowrap; }
+  ul.bullets { margin: 2px 0 0; padding-left: 16px; }
+  ul.bullets li { margin-bottom: 2px; }
+  .earlier { border-top: 1px dashed #d8dfe6; margin-top: 4px; padding-top: 4px; }
+  .earlier-item { margin-bottom: 3px; font-size: 11.3px; }
+  .earlier-item .role-title { font-size: 11.3px; }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 3px;
+  }
+  .card {
+    border: 1px solid #d8dfe6;
+    border-radius: 6px;
+    padding: 6px 9px;
+    background: #f9fafc;
+  }
+  .card.highlight { background: #eef4fa; border-color: #b9cede; }
+  .card h3 { margin: 0 0 2px; font-size: 11.5px; color: #16324f; }
+  .card .sub { font-size: 9.5px; color: #6b7885; margin-bottom: 3px; }
+  .card ul { margin: 0; padding-left: 14px; font-size: 10.3px; }
+  .card ul li { margin-bottom: 2px; }
+  .card .link { font-size: 9.5px; color: #2f6690; margin-top: 3px; display: block; word-break: break-all; }
+
+  .compact-list { margin-top: 3px; border-top: 1px dashed #d8dfe6; padding-top: 3px; }
+  .compact-item { font-size: 10.3px; margin-bottom: 2px; color: #2a333d; }
+  .compact-item .link-inline { color: #2f6690; font-size: 9.8px; }
+
+  .group-label { font-size: 9.8px; text-transform: uppercase; letter-spacing: 0.6px; color: #6b7885; font-weight: 700; margin: 5px 0 3px; }
+  .group-label:first-of-type { margin-top: 1px; }
+
+  .skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .skills h4 { font-size: 10.8px; color: #16324f; margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .skills ul { margin: 0; padding-left: 14px; font-size: 10.5px; }
+  .skills ul li { margin-bottom: 2px; }
+
+  .foot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    page-break-inside: avoid;
+  }
+  .foot-grid h4 { font-size: 10.8px; color: #16324f; margin: 0 0 3px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .foot-grid p, .foot-grid ul { font-size: 10.3px; margin: 0 0 3px; padding-left: 14px; }
+  .foot-grid ul li { margin-bottom: 2px; }
+
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; margin: 0; padding: 0; max-width: 100%; }
+  }
+  @media (max-width: 720px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .cards, .skills, .foot-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>Sai Sri Charan Kotamraju</h1>
+  <div class="tagline">PRODUCT MANAGER &mdash; DATA, AI/ML &amp; AGENTIC SYSTEMS</div>
+  <div class="tagline" style="font-weight:400; color:#45535f; margin-top:-4px;">Telemetry &amp; Metrics-Driven Decisioning | LLM / Agentic Harness Design | Prompt Engineering | Threshold &amp; Model-Statistics Analysis</div>
+  <div class="contact">
+    Hyderabad, India &nbsp;|&nbsp; <a href="mailto:charan.kotamraju@gmail.com">charan.kotamraju@gmail.com</a> &nbsp;|&nbsp; +91-9052797638 &nbsp;|&nbsp;
+    <a href="https://linkedin.com/in/sai-sri-charan-kotamraju">linkedin.com/in/sai-sri-charan-kotamraju</a> &nbsp;|&nbsp;
+    <a href="https://charan-kotamraju-app.vercel.app">charan-kotamraju-app.vercel.app</a> &nbsp;|&nbsp;
+    <a href="https://github.com/enigmaicon-eng">github.com/enigmaicon-eng</a>
+  </div>
+  <hr class="rule">
+
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    Data-driven Product Manager with 9+ years shipping <strong>AI/ML products</strong> at JPMorgan Chase, Accenture, and Wipro, with a working practice of translating <strong>telemetry and model statistics into ship/no-ship decisions</strong> rather than starting from opinion.
+    Built and validated production ML decisioning thresholds by running <strong>historical backtests and threshold-sensitivity analysis</strong> with data scientists &mdash; surfacing false-positive/negative rates and confidence distributions at each candidate threshold &mdash; before taking recommendations to stakeholders for a joint go-live decision.
+    Builds directly with <strong>LLMs and agentic systems</strong> as a personal practice: designed and shipped the <strong>Agentic PM Council</strong>, a 13-agent harness with prompt-level orchestration and built-in quality gates that block low-confidence AI output before it reaches a decision; and <strong>Enterprise Intelligence Workspace</strong>, a retrieval-augmented system with a custom embedding, vector-retrieval, and LLM generation pipeline.
+    Ships open-source developer tools directly to the builder community (GitHub, 7+ stars) and has built and launched an AI-powered developer-facing product (Eigenvex) end-to-end solo. CSPO and PMP certified; PGDM (MBA-equivalent), MICA.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><div class="num">4 Shipped</div><div class="label">AI/ML Products in Production, Financial Services</div></div>
+    <div class="stat"><div class="num">13-Agent</div><div class="label">Self-Built Agentic Harness with Prompt-Level Quality Gates</div></div>
+    <div class="stat"><div class="num">RAG</div><div class="label">Custom Embedding + Vector Retrieval + LLM Generation Pipeline, Self-Built</div></div>
+  </div>
+
+  <h2>Professional Experience</h2>
+
+  <div class="role">
+    <div class="role-head">
+      <div><span class="role-title">Product Manager, ATM Channel and Home Lending</span> &nbsp;&mdash;&nbsp; <span class="role-org">JPMorgan Chase &amp; Co.</span></div>
+      <div class="role-dates">Hyderabad, India | Sep 2023 – Present</div>
+    </div>
+    <ul class="bullets">
+      <li>Defined and validated production <strong>ML decisioning thresholds</strong> for an AI cash optimization engine: worked directly with data scientists to understand <strong>confidence distributions and historical false-positive/false-negative rates</strong> at each candidate threshold, built a <strong>threshold-sensitivity analysis</strong> translating model statistics into business trade-offs (stockout risk, cost reduction, auditability), and ran <strong>historical backtests</strong> before presenting a data-backed recommendation to strategy, finance, and operations stakeholders for joint sign-off &mdash; cutting unnecessary cycles by <strong>~20%</strong> and targeting tens of millions in annual cost avoidance.</li>
+      <li>Defined the <strong>detection logic, alerting thresholds, and telemetry-derived signal specifications</strong> for a real-time anomaly-detection platform monitoring hardware, transaction, and data health across <strong>16,000+ endpoints</strong> processing <strong>$200B+</strong> in annual volume; wrote the API contract and ran threshold calibration testing against historical failure data before go-live, with Tableau dashboards surfacing resiliency signals to operations and executive leadership.</li>
+      <li>Independently conceived, designed, and built the <strong>Agentic PM Council</strong>, a 13-agent AI system with a <strong>prompt-engineered, stage-gated harness</strong> that runs any product ask through decision to delivery, with <strong>built-in quality gates that block low-confidence or unverified AI output</strong> before it reaches a backlog. Drove voluntary adoption beyond my own team across the wider Product organization (initial rollout: 11 team members), with ongoing enhancement requests from adopters.</li>
+      <li>Owned enterprise regulatory product delivery for HMDA compliance, translating federal reporting requirements into engineering scope and audit-ready reporting dashboards across 100,000+ annual loan records, reducing manual review effort by <strong>~60%</strong> while maintaining <strong>100% federal compliance</strong>.</li>
+      <li>Shipped an automated credit qualification model for a $40B+ annual origination portfolio, co-designing model outputs and evaluation criteria with Home Lending Advisors and underwriters, cutting application turnaround by <strong>~40%</strong>.</li>
+      <li>Conceived 4 AI/ML products with no existing mandate, built business cases from first principles, secured Managing Director sponsorship, and coordinated distributed engineering teams across <strong>7 scrum teams (50+ engineers)</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div><span class="role-title">Product &amp; Strategy Senior Consultant</span> &nbsp;&mdash;&nbsp; <span class="role-org">Accenture</span></div>
+      <div class="role-dates">Hyderabad, India | Jun 2021 – Sep 2023</div>
+    </div>
+    <ul class="bullets">
+      <li>Shipped an <strong>ML-based Next Best Action engine</strong> for a Fortune 500 media client: defined product requirements around commercial outcomes (subscriber growth, churn reduction) rather than raw model-accuracy metrics, worked with the data science team to design the <strong>model-monitoring framework</strong> and specify which production metrics would trigger a recalibration review, driving measurable subscriber growth and winning CXO-level recognition.</li>
+      <li>Delivered a GCP data platform (BigQuery, Dataflow, Cloud Storage) with a Tableau reporting layer, consolidating <strong>10+ legacy data sources</strong> and migrating ~5&ndash;10 TB of historical data for a global media enterprise with a cross-functional team of 8&ndash;12, on time and within scope.</li>
+      <li>Led enterprise transformation and cloud modernization programmes for Telecom and Media clients, managing a delivery team of 6 consultants and analysts across <strong>5+ client engagements</strong> spanning NA and EU markets and <strong>$5M+ engagements</strong>.</li>
+      <li>Drove operational efficiency improvements through automation and workflow redesign, cutting delivery cycle time and time to market by <strong>~20%</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <div><span class="role-title">Product &amp; Strategy Consultant</span> &nbsp;&mdash;&nbsp; <span class="role-org">Wipro</span></div>
+      <div class="role-dates">Pune, India | Feb 2018 – Jun 2021</div>
+    </div>
+    <ul class="bullets">
+      <li>Led 8 enterprise transformation programmes for Communications, Media, and Technology clients, designing target operating models and <strong>SLA frameworks</strong> that drove <strong>~25&ndash;30%</strong> operational cost reduction; promoted within 2 years.</li>
+      <li>Delivered enterprise software solutions across Telecom domain platforms, supporting <strong>10+ customer-facing systems</strong>.</li>
+      <li>Collaborated with cross-functional engineering and QA teams to build, test, and support enterprise application delivery across <strong>10+ major production rollouts</strong>.</li>
+      <li>Owned end-to-end SDLC activities &mdash; requirements analysis, development, testing, deployment, and production support &mdash; across <strong>10+ customer and client accounts</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="earlier">
+    <div class="earlier-item">
+      <span class="role-title">Senior Programmer Analyst &mdash; Accenture</span> &nbsp;|&nbsp; Hyderabad, India | 2012 – 2014 &nbsp;&mdash;&nbsp;
+      Delivered SAP ERP functional implementation for a major automobile manufacturer, bridging business and technology teams to translate operational workflows into system configurations.
+    </div>
+    <div class="earlier-item">
+      <span class="role-title">Head of Business Development, Supply &mdash; OYO Rooms</span> &nbsp;|&nbsp; India | 2016 – 2018 &nbsp;&mdash;&nbsp;
+      Led supply expansion across 4 cities with a team of 5, renegotiating high-value partner contracts to restore profitability and grow market share.
+    </div>
+  </div>
+
+  <h2>LLM &amp; Agentic Systems Portfolio</h2>
+
+  <div class="group-label">On the Job</div>
+  <div class="cards" style="grid-template-columns: 1fr;">
+    <div class="card highlight">
+      <h3>Agentic PM Council &mdash; Prompt-Engineered, Stage-Gated AI Harness</h3>
+      <div class="sub">Internal AI-first product workflow system &middot; self-built &middot; 13 specialist agents</div>
+      <ul>
+        <li>Runs any product ask (idea, epic, brief, or codebase) through a stage-gated process from decision to delivery, with a mandatory approval checkpoint before execution</li>
+        <li>Built-in quality gates flag low-confidence or unverified AI output before it reaches a decision, rather than accepting it uncritically</li>
+        <li>Adopted org-wide by teams beyond the originating team, with ongoing enhancement requests from adopters</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="group-label">Independent Projects</div>
+  <div class="cards" style="grid-template-columns: repeat(2, 1fr);">
+    <div class="card">
+      <h3>Enterprise Intelligence Workspace</h3>
+      <div class="sub">Python &middot; 7 GitHub stars &middot; in daily production use</div>
+      <ul>
+        <li>Custom-built RAG pipeline: embedding generation, vector retrieval, and LLM generation layers applied to PM productivity workflows</li>
+        <li>Working/episodic/semantic/procedural memory architecture</li>
+      </ul>
+      <span class="link">github.com/enigmaicon-eng/Enterprise-Intelligence</span>
+    </div>
+
+    <div class="card">
+      <h3>AI Enterprise OS</h3>
+      <div class="sub">TypeScript &middot; MIT licensed &middot; open source</div>
+      <ul>
+        <li>Graph-native adaptive multi-agent orchestration with trust-aware routing</li>
+        <li>Runtime-embedded governance: constitutional constraints, auditability, bounded autonomy</li>
+      </ul>
+      <span class="link">github.com/enigmaicon-eng/AI-Enterprise-OS</span>
+    </div>
+  </div>
+
+  <div class="compact-list">
+    <div class="compact-item"><strong>Eigenvex</strong> &mdash; solo-built, end-to-end AI-powered developer tool: system-design interview simulator with company-calibrated scoring rubrics (Google, Meta, Amazon, Netflix) across 7 formats and 300+ questions. Live in public beta. <span class="link-inline">eigenvex-app.vercel.app</span></div>
+    <div class="compact-item"><strong>Odyssey (Civilization OS) &amp; MathVerse</strong> &mdash; additional independently designed AI-native knowledge platforms. <span class="link-inline">civilization-os-chi.vercel.app</span></div>
+  </div>
+
+  <h2>Core Skills</h2>
+  <div class="skills">
+    <div>
+      <h4>Data-Driven Product Management</h4>
+      <ul>
+        <li>Metrics Definition (Online &amp; Offline)</li>
+        <li>Telemetry &amp; Usage-Funnel Analysis</li>
+        <li>Threshold Sensitivity &amp; Backtesting</li>
+        <li>Model Statistics Translation (Confidence, FP/FN Rates)</li>
+        <li>Hypothesis-Driven, Ship/No-Ship Decisioning</li>
+      </ul>
+    </div>
+    <div>
+      <h4>AI/ML &amp; LLM Systems</h4>
+      <ul>
+        <li>Agentic Harness Design &amp; Multi-Agent Orchestration</li>
+        <li>Prompt Engineering &amp; Quality Gating</li>
+        <li>RAG Pipeline Design (Embedding, Retrieval, Generation)</li>
+        <li>Model-Behavior Evaluation</li>
+        <li>AI/ML Product Delivery (4 Shipped Products)</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Tools &amp; Builder Engagement</h4>
+      <ul>
+        <li>SQL &middot; Tableau &middot; JIRA &middot; Confluence</li>
+        <li>AWS &middot; GCP &middot; Azure</li>
+        <li>TypeScript &middot; Python</li>
+        <li>Open-Source Product Shipping (GitHub)</li>
+        <li>Solo End-to-End AI Product Launch</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Education, Certifications &amp; Portfolio</h2>
+  <div class="foot-grid">
+    <div>
+      <h4>Education</h4>
+      <p><strong>PGDM, Marketing and Communication</strong> (MBA-equivalent)<br>MICA, Ahmedabad | 2014–2016</p>
+      <p><strong>B.E., Electronics and Telecommunications</strong><br>JNTU Hyderabad | 2007–2011</p>
+    </div>
+    <div>
+      <h4>Certifications</h4>
+      <ul>
+        <li>Certified Scrum Product Owner (CSPO), Scrum Alliance, 2024</li>
+        <li>Project Management Professional (PMP)&reg;, PMI, 2020</li>
+      </ul>
+      <p style="font-size:9.8px; color:#6b7885; margin-top:4px;">Also completed: Professional Scrum Product Owner I &middot; Business Transformation with Google Cloud &middot; Agile Meets Design Thinking</p>
+    </div>
+    <div>
+      <h4>Portfolio</h4>
+      <ul>
+        <li>charan-kotamraju-app.vercel.app</li>
+        <li>Agentic PM Council (internal case study)</li>
+        <li>Enterprise Intelligence Workspace</li>
+        <li>AI Enterprise OS</li>
+        <li>Eigenvex &middot; Odyssey &middot; MathVerse</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

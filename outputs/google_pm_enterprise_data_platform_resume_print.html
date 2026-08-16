@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+@page { size: letter; margin: 0.45in 0.55in; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Calibri, 'Gill Sans', Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.32;
+  color: #111;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+h1 {
+  font-size: 21pt;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #0d1b2a;
+  margin-bottom: 3px;
+}
+.contact-line {
+  font-size: 9pt;
+  color: #444;
+  margin-bottom: 4px;
+  letter-spacing: 0.2px;
+}
+.header-divider {
+  border: none;
+  border-top: 2px solid #0d1b2a;
+  margin: 5px 0 8px;
+}
+h2 {
+  font-size: 9pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #0d1b2a;
+  border-bottom: 1.5px solid #0d1b2a;
+  padding-bottom: 2px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  page-break-after: avoid;
+}
+.company-block { margin-top: 7px; }
+.company-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  page-break-after: avoid;
+}
+.company-name { font-size: 10.5pt; font-weight: 700; color: #0d1b2a; }
+.company-meta { font-size: 9pt; color: #555; text-align: right; }
+.job-title {
+  font-size: 9.5pt;
+  font-style: italic;
+  color: #333;
+  margin-top: 1px;
+  margin-bottom: 3px;
+  page-break-after: avoid;
+}
+.skills-line { margin-bottom: 2px; line-height: 1.35; }
+.skills-line strong { font-weight: 700; color: #0d1b2a; }
+ul { padding-left: 13px; margin: 2px 0 3px; }
+li { margin-bottom: 1.5px; line-height: 1.3; page-break-inside: avoid; }
+.profile-text { line-height: 1.35; margin-bottom: 2px; }
+.edu-line { margin-bottom: 2px; }
+p { margin-bottom: 2px; }
+a { color: #111; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<h1>Sai Sri Charan Kotamraju</h1>
+<hr class="header-divider">
+<p class="contact-line">charan.kotamraju@gmail.com &nbsp;|&nbsp; +91-9052797638 &nbsp;|&nbsp; linkedin.com/in/sai-sri-charan-kotamraju &nbsp;|&nbsp; Hyderabad, India</p>
+
+<h2>Profile</h2>
+<p class="profile-text">Product Manager with 12+ years of experience across AI/ML platforms, enterprise data infrastructure, and cloud products, including 3 years of formal PM ownership at JPMorgan Chase. Shipped four AI/ML platform products 0-to-1 — including a real-time enterprise data platform on AWS consolidating signals across 16,000+ endpoints and a GCP data platform unifying 10+ legacy sources — all conceived without mandate and delivered across large cross-functional teams. Builds RAG architectures, knowledge graphs, and multi-agent orchestration systems hands-on; CSPO and PMP certified.</p>
+
+<h2>Skills</h2>
+<p class="skills-line"><strong>Product and Delivery:</strong> Enterprise Data Platform PM, 0-to-1 Product Conception, PRD and Feature Specification, Product Roadmap, Platform Adoption, OKR-driven Delivery, Agile/Scrum, Cross-functional Leadership, API and Platform Products</p>
+<p class="skills-line"><strong>AI and Data:</strong> RAG (Retrieval-Augmented Generation), Semantic Modeling, Knowledge Graphs, GraphRAG, Hybrid Search, Agentic AI, Multi-agent Orchestration, ML Decisioning, Anomaly Detection</p>
+<p class="skills-line"><strong>Technical:</strong> AWS (EC2, S3, Lambda), GCP (BigQuery, Dataflow, Cloud Storage), Azure, SQL, Tableau, Python, TypeScript, JIRA, Confluence, Figma</p>
+<p class="skills-line"><strong>Domain:</strong> Enterprise Data Platforms, Data Governance, Data Privacy and Compliance, Structured and Unstructured Data, Financial Services, Regulatory Compliance</p>
+<p class="skills-line"><strong>Certifications:</strong> CSPO (Scrum Alliance, 2024) &nbsp;|&nbsp; PMP (PMI, 2020)</p>
+
+<h2>Experience</h2>
+
+<div class="company-block">
+  <div class="company-line">
+    <span class="company-name">JPMorgan Chase and Co.</span>
+    <span class="company-meta">Hyderabad, India &nbsp;|&nbsp; Sep 2023 – Present</span>
+  </div>
+  <p class="job-title">Product Manager, ATM Channel and Home Lending</p>
+  <ul>
+    <li>Built a real-time enterprise data platform on AWS — detection logic, alerting thresholds, API specs — consolidating hardware, transaction, and data health signals across 16,000+ ATM endpoints processing $200B+ in annual transaction volume.</li>
+    <li>Delivered a federal HMDA data governance product on Encompass, coordinating 3 scrum teams (18 engineers) to reduce manual data review by ~60% across 100,000+ annual records with 100% federal compliance.</li>
+    <li>Owned roadmap for an AI cash optimisation engine, validating ML decisioning thresholds with data scientists and finance stakeholders; cut ATM replenishment cycles by ~20%, targeting tens of millions in annual cost avoidance.</li>
+    <li>Co-designed ML model outputs for an automated credit qualification platform serving a $40B+ origination portfolio, aligning data science outputs with underwriter and advisor decisioning scenarios; reduced application turnaround by ~40%.</li>
+    <li>Conceived 4 AI/ML platform products with no prior mandate, authored PRDs from first principles, secured Managing Director sponsorship, and led quarterly roadmap reviews across 7 scrum teams (50+ engineers) aligned to OKRs.</li>
+  </ul>
+</div>
+
+<div class="company-block">
+  <div class="company-line">
+    <span class="company-name">Accenture</span>
+    <span class="company-meta">Hyderabad, India &nbsp;|&nbsp; Jun 2021 – Aug 2023</span>
+  </div>
+  <p class="job-title">Product and Strategy Consultant</p>
+  <ul>
+    <li>Delivered a GCP data platform (BigQuery, Dataflow, Cloud Storage) consolidating 10+ legacy sources and migrating ~5–10 TB of structured and unstructured historical data for a global media enterprise; cross-functional team of 8–12, on time and within scope.</li>
+    <li>Defined requirements and drove platform adoption for an ML-based Next Best Action engine for a Fortune 500 media client, delivering measurable subscriber growth and churn reduction with CXO-level recognition for commercial impact.</li>
+  </ul>
+</div>
+
+<div class="company-block">
+  <div class="company-line">
+    <span class="company-name">Wipro</span>
+    <span class="company-meta">Pune, India &nbsp;|&nbsp; Feb 2018 – May 2021</span>
+  </div>
+  <p class="job-title">Product and Strategy Analyst</p>
+  <ul>
+    <li>Led 8 enterprise data and platform transformation programmes for CMT clients, designing target operating models and SLA frameworks that drove ~25–30% operational cost reduction; promoted within 2 years.</li>
+  </ul>
+</div>
+
+<div class="company-block">
+  <div class="company-line">
+    <span class="company-name">OYO Rooms</span>
+    <span class="company-meta">Hyderabad, India &nbsp;|&nbsp; 2016 – 2018</span>
+  </div>
+  <p class="job-title">Head of Business Development, Supply</p>
+  <ul>
+    <li>Expanded supply inventory across 4 cities with a team of 5, renegotiating partner contracts to restore market profitability and grow unit share.</li>
+  </ul>
+</div>
+
+<h2>Technical Projects</h2>
+<ul>
+  <li><strong>AI Enterprise OS</strong> (TypeScript, JavaScript &nbsp;|&nbsp; github.com/enigmaicon-eng/AI-Enterprise-OS): Designed and prototyped a multi-agent enterprise orchestration runtime with graph-native memory infrastructure, runtime governance, and adaptive compliance layers; architecture directly addresses knowledge graph design, agentic intelligence, and data governance challenges central to enterprise data platform development.</li>
+  <li><strong>Enterprise Intelligence Workspace</strong> (Python &nbsp;|&nbsp; github.com/enigmaicon-eng/Enterprise-Intelligence): Built a RAG execution environment with persistent episodic and semantic memory systems applied to enterprise PM workflows; demonstrates hands-on implementation of RAG pipelines and semantic modeling.</li>
+</ul>
+
+<h2>Education</h2>
+<p class="edu-line"><strong>PGDM, Marketing and Communication</strong> &nbsp;|&nbsp; MICA, Ahmedabad &nbsp;|&nbsp; 2014–2016</p>
+<p class="edu-line"><strong>B.E., Electronics and Telecommunications</strong> &nbsp;|&nbsp; JNTU Hyderabad &nbsp;|&nbsp; 2007–2011</p>
+
+<h2>Certifications</h2>
+<ul>
+  <li>Certified Scrum Product Owner (CSPO) &nbsp;|&nbsp; Scrum Alliance &nbsp;|&nbsp; 2024</li>
+  <li>Project Management Professional (PMP) &nbsp;|&nbsp; PMI &nbsp;|&nbsp; 2020</li>
+</ul>
+
+</body>
+</html>
