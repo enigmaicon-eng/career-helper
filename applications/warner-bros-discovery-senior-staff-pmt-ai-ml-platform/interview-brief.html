@@ -329,7 +329,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
 <div class="shell">
 
   <div class="masthead">
-    <div class="eyebrow"><span class="dot"></span>Interview Brief &middot; Prepared 2 Sep 2026 &middot; built to be your only source</div>
+    <div class="eyebrow"><span class="dot"></span>Interview Brief &middot; Prepared 2 Sep &middot; audited &amp; expanded 3 Sep 2026 &middot; built to be your only source</div>
     <h1>Senior Staff Product Manager &ndash; Technical, Data &amp; Audience Platform (AI/ML Roadmap &amp; Platform Strategy) &mdash; Warner Bros. Discovery</h1>
     <div class="meta-row">
       <span class="pill">Wed 9 Sep 2026 &middot; 7:00 PM IST</span>
@@ -357,11 +357,15 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       <li><a href="#media-track-record">Media &amp; entertainment track record</a></li>
       <li><a href="#agentic">Agentic AI, built hands-on</a></li>
       <li><a href="#ai-product-discipline">The AI evaluation lens</a></li>
+      <li><a href="#prd-toolkit">The artifacts: PRD, brief, eval, launch</a></li>
+      <li><a href="#tradeoff-scorecard">Tradeoff scorecard &amp; vendor eval</a></li>
       <li><a href="#ml-systems">ML systems: lifecycle, evals, MLOps</a></li>
       <li><a href="#genai-patterns">GenAI, RAG &amp; agentic patterns</a></li>
       <li><a href="#data-platform">Data platform: lakehouse to serving</a></li>
+      <li><a href="#architecture">The reference architecture</a></li>
       <li><a href="#platform-vs-bespoke">Platform capability vs. bespoke</a></li>
       <li><a href="#cost-finops">AI cost, inference &amp; FinOps</a></li>
+      <li><a href="#value-sizing">Value sizing &mdash; worked estimation</a></li>
       <li><a href="#governance">Governance, responsible AI &amp; privacy</a></li>
       <li><a href="#domain-primers">Domain primers</a></li>
       <li><a href="#industry-pov">Industry POV &mdash; media data + AI</a></li>
@@ -378,6 +382,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       <li><a href="#product-vision">Your 18-month product vision</a></li>
       <li><a href="#the-decision-forum">The value-review forum &amp; who says yes</a></li>
       <li><a href="#org-design">Team structure &amp; operating model</a></li>
+      <li><a href="#behavioral-map">Behavioral question &rarr; story map</a></li>
       <li><a href="#star-scaffolds">STAR scaffolds &mdash; 3 stories you owe</a></li>
       <li><a href="#todo">Done-by-Tuesday gate</a></li>
       <li><a href="#logistics">Logistics readiness</a></li>
@@ -484,15 +489,15 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
 
         <div class="plan-day">
           <div class="ph"><span class="pd">Saturday 5 Sep &mdash; 1 hour</span><span class="pt">Agentic + the evaluation lens</span><span class="plan-pips"><span class="plan-pip"></span></span></div>
-          <div class="plan-row"><span class="rk">Read</span><p><a href="#agentic">Agentic AI, built hands-on</a> &middot; <a href="#ai-product-discipline">The AI evaluation lens</a> &middot; <a href="#platform-vs-bespoke">Platform capability vs. bespoke</a>.</p></div>
+          <div class="plan-row"><span class="rk">Read</span><p><a href="#agentic">Agentic AI, built hands-on</a> &middot; <a href="#ai-product-discipline">The AI evaluation lens</a> &middot; <a href="#prd-toolkit">The artifacts: PRD, brief, eval, launch</a> &middot; <a href="#tradeoff-scorecard">Tradeoff scorecard &amp; vendor eval</a> &middot; <a href="#platform-vs-bespoke">Platform capability vs. bespoke</a>.</p></div>
           <div class="plan-row"><span class="rk">Do</span><p>From memory: draw the Agentic PM Council's stage-gated pipeline (intake &rarr; research &rarr; draft &rarr; analysis &rarr; HITL gate &rarr; execute) and name each guardrail. State the platform-vs-bespoke decision rule in one sentence.</p></div>
           <div class="plan-row"><span class="rk">Checkpoint</span><p>You can talk through "when does AI work become a shared platform capability" with the page closed, using your own two worked examples.</p></div>
         </div>
 
         <div class="plan-day">
           <div class="ph"><span class="pd">Sunday 6 Sep &mdash; 5 hours</span><span class="pt">Own the core (the big day)</span><span class="plan-pips"><span class="plan-pip"></span><span class="plan-pip"></span><span class="plan-pip"></span><span class="plan-pip"></span><span class="plan-pip"></span></span></div>
-          <div class="plan-row"><span class="rk">Block A &middot; 2h</span><p><a href="#ml-systems">ML systems: lifecycle, evals, MLOps</a> + <a href="#genai-patterns">GenAI, RAG &amp; agentic patterns</a> + <a href="#data-platform">Data platform: lakehouse to serving</a>. Read every diagram.</p></div>
-          <div class="plan-row"><span class="rk">Block B &middot; 1.5h</span><p>All seven <a href="#domain-primers">domain primers</a> &mdash; read the lakehouse/semantic-layer and the recommendation-systems primers <strong>twice</strong>. Then <a href="#cost-finops">AI cost, inference &amp; FinOps</a> and <a href="#governance">Governance, responsible AI &amp; privacy</a>.</p></div>
+          <div class="plan-row"><span class="rk">Block A &middot; 2h</span><p><a href="#ml-systems">ML systems: lifecycle, evals, MLOps</a> + <a href="#genai-patterns">GenAI, RAG &amp; agentic patterns</a> + <a href="#data-platform">Data platform: lakehouse to serving</a> + <a href="#architecture">The reference architecture</a> (be able to draw it). Read every diagram.</p></div>
+          <div class="plan-row"><span class="rk">Block B &middot; 1.5h</span><p>All ten <a href="#domain-primers">domain primers</a> &mdash; read the lakehouse/semantic-layer (1), the recommendation-systems (4) and the experimentation/causal-inference (8) primers <strong>twice</strong>. Then <a href="#cost-finops">AI cost, inference &amp; FinOps</a>, <a href="#value-sizing">Value sizing</a> and <a href="#governance">Governance, responsible AI &amp; privacy</a>.</p></div>
           <div class="plan-row"><span class="rk">Block C &middot; 1.5h</span><p><a href="#wbd-context">WBD's business &amp; the DAP org</a> until the stack is automatic &middot; <a href="#dap-competitors-peers">Peer platforms &amp; build/buy</a> &middot; <a href="#risks">Where WBD / DAP is hard</a> &middot; <a href="#industry-pov">Industry POV</a> &middot; <a href="#numbers-cold">Numbers to have cold</a>.</p></div>
           <div class="plan-row"><span class="rk">Checkpoint</span><p>You can define semantic layer, feature store, model registry, drift, champion/challenger, NDCG/CTR, RAG eval and agent observability unprompted; you can say the WBD stack and the split situation back; you can recite the numbers block.</p></div>
         </div>
@@ -506,7 +511,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
 
         <div class="plan-day">
           <div class="ph"><span class="pd">Tuesday 8 Sep &mdash; 2 hours</span><span class="pt">Weak spots + logistics</span><span class="plan-pips"><span class="plan-pip"></span><span class="plan-pip"></span></span></div>
-          <div class="plan-row"><span class="rk">Read</span><p><a href="#star-scaffolds">STAR scaffolds</a> + the <a href="#todo">done-by-Tuesday gate</a> &middot; <a href="#interview-craft">Running the 1:1</a> &middot; <a href="#question-bank">question bank</a> categories A3 and B2 &middot; <a href="#logistics">Logistics readiness</a>.</p></div>
+          <div class="plan-row"><span class="rk">Read</span><p><a href="#behavioral-map">Behavioral question &rarr; story map</a> + <a href="#star-scaffolds">STAR scaffolds</a> + the <a href="#todo">done-by-Tuesday gate</a> &middot; <a href="#interview-craft">Running the 1:1</a> &middot; <a href="#question-bank">question bank</a> categories A3 and B2 &middot; <a href="#logistics">Logistics readiness</a>.</p></div>
           <div class="plan-row"><span class="rk">Do</span><p><strong>Write them down</strong>, in STAR form: the failure story, the disagreement-with-a-manager story, the mentorship story. Draft the two thin design answers (an AI-native analytics capability; an agentic data-workflow assistant). Lock your logistics numbers.</p></div>
           <div class="plan-row"><span class="rk">Checkpoint</span><p>All three personal stories exist on paper, each ending in a specific changed practice.</p></div>
         </div>
@@ -1146,6 +1151,101 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       </div>
     </section>
 
+    <section id="prd-toolkit">
+      <h2>The artifacts &mdash; PRD, product brief, eval criteria, launch-readiness</h2>
+      <p class="section-sub">The JD's Responsibility #3 is <em>"write AI-focused PRDs, product briefs, model/agent behavior requirements, evaluation criteria, and launch readiness requirements."</em> A Senior-Staff interview will ask you to walk through your PRD structure or critique one. Here are the concrete skeletons &mdash; be able to reproduce these from memory and say <em>why</em> each field exists.</p>
+
+      <h3>1 &middot; The product brief (one page) &mdash; the intake decision package</h3>
+      <div class="card">
+        <p style="margin-top:0">This is what enters the intake forum. If you can't fill every field, the idea isn't ready.</p>
+        <ol style="margin-bottom:0">
+          <li><strong>Problem &amp; owner</strong> &mdash; the business problem in one sentence; the accountable business owner (who signs the value case).</li>
+          <li><strong>Primary KPI + guardrail + unit-cost target</strong> &mdash; "delivers X business quantity, measured this way, at or below Y guardrail, for &le; Z per unit." One sentence.</li>
+          <li><strong>Value (low / base / high)</strong> &mdash; sized against the cost of the status quo, assumptions documented.</li>
+          <li><strong>Six-lens scores</strong> &mdash; value, feasibility, cost, data readiness, governance, reuse; each a short rationale, not just a number.</li>
+          <li><strong>Reuse call</strong> &mdash; platform capability or bespoke, and why (reuse potential &times; demand beyond team 1).</li>
+          <li><strong>Top 3 named risks + mitigations</strong> &mdash; data, governance, model, adoption, or cost, whichever bind.</li>
+          <li><strong>Recommendation</strong> &mdash; accept / send back for data / decline / pilot-only &mdash; one line, with the named downside.</li>
+        </ol>
+      </div>
+      <p>This is the <strong>STK-01</strong> business-case format &mdash; the one you built four times at JPMC and got MD-funded &mdash; compressed to a page and institutionalised as the intake standard.</p>
+
+      <h3>2 &middot; The AI PRD skeleton</h3>
+      <div class="table-wrap">
+        <table class="usecase-table">
+          <thead><tr><th>Section</th><th>What goes in it</th><th>Why it exists</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Context &amp; goal</strong></td><td>The problem, the users/consumers (human <em>and</em> machine), the business KPI + guardrail + unit-cost target, non-goals.</td><td>Anchors every downstream decision to a measurable outcome; non-goals prevent scope creep.</td></tr>
+            <tr><td><strong>Consumers &amp; interface contract</strong></td><td>Who/what consumes the output; the output schema (typed, versioned); sync vs. async; latency budget; the activation path.</td><td>An ML/agent output is a product interface &mdash; the NBA-engine "output contract the CRM stack consumes without a rebuild" (<strong>PM-05</strong>).</td></tr>
+            <tr><td><strong>Data requirements &amp; readiness</strong></td><td>Source data products, freshness/quality SLAs needed, lineage, consent/purpose constraints, gaps to close before build.</td><td>Data readiness is a feasibility gate, not an assumption &mdash; especially in a two-legacy-stack, mid-split estate.</td></tr>
+            <tr><td><strong>Model / agent behavior requirements</strong></td><td>For a model: the prediction, the confidence semantics, the decision tiers (auto / escalate / refer), cold-start behavior, fairness constraints. For an agent: the action space, per-stage tool scope, autonomous-vs-HITL boundary, stop conditions, escalation path.</td><td>This is the spec the model/agent is held to &mdash; the tiered-output design from the credit model (<strong>TECH-03</strong>) and the stage-gate/tool-scope design from the Agentic PM Council (<strong>PM-06</strong>).</td></tr>
+            <tr><td><strong>Evaluation criteria</strong></td><td>Offline: golden set + a launch bar, regression set, adversarial set, slice analysis. Online: the guardrail metric and the controlled-test design.</td><td>Defines "good enough to ship" objectively, before anyone is emotionally invested in shipping.</td></tr>
+            <tr><td><strong>Governance &amp; risk</strong></td><td>Privacy/consent enforcement point, model-risk class, brand-safety / prohibited-claim rules, audit &amp; lineage requirements, the required sign-offs.</td><td>The HMDA legal-to-rules discipline (<strong>STK-03</strong>), sized to the capability's blast radius.</td></tr>
+            <tr><td><strong>Cost model</strong></td><td>Unit-cost target; model-size / routing / caching / batch-vs-real-time choices against it; build vs. buy vs. reuse.</td><td>Cost is a design constraint at a loss-making company using AI for efficiency &mdash; not an infra afterthought.</td></tr>
+            <tr><td><strong>Observability &amp; monitoring</strong></td><td>What's logged (step-level for agents), drift detection, the recalibration trigger + named owner + decision log, the dashboards.</td><td>What makes the capability governable and debuggable after launch (<strong>CON-02</strong> recalibration governance).</td></tr>
+            <tr><td><strong>Rollout &amp; rollback</strong></td><td>Shadow &rarr; canary &rarr; promote; the rollback trigger defined before launch; the prior version kept hot.</td><td>Never a hard cutover &mdash; the champion/challenger discipline.</td></tr>
+            <tr><td><strong>Launch-readiness checklist</strong></td><td>See below &mdash; the co-signed gate.</td><td>Turns "are we ready" into a checklist, not a judgment call.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3 &middot; Launch-readiness checklist &mdash; the co-signed gate</h3>
+      <div class="card">
+        <ul style="margin:0">
+          <li>&#9633; Business KPI defined, with a <strong>controlled online test</strong> designed (real control, powered, measurement window) &mdash; not just an offline metric.</li>
+          <li>&#9633; Offline eval bar cleared on the golden set; regression set not degraded; adversarial set contained; slice analysis shows no broken segment.</li>
+          <li>&#9633; Calibration checked (for scoring models); the score&rarr;action operating point signed by the business owner.</li>
+          <li>&#9633; Feature/serving parity confirmed (feature store); latency budget met; unit cost within target.</li>
+          <li>&#9633; Privacy/legal sign-off; AI-governance review sized to blast radius; audit &amp; lineage in place.</li>
+          <li>&#9633; For agents: no autonomous state-changing action without a human gate; tool scope least-privilege per stage; step-level observability live; stop conditions set.</li>
+          <li>&#9633; Monitoring live: drift detection, guardrail alerts, cost dashboard; recalibration trigger + named owner + decision log.</li>
+          <li>&#9633; Rollback trigger defined; prior version hot; on-call and runbook ready.</li>
+          <li>&#9633; Sign-offs recorded: PM, DS, engineering, activation/consumer owner, privacy/legal, AI governance, FinOps.</li>
+        </ul>
+      </div>
+      <div class="altitude-note">If she hands you a PRD and asks "what's missing" &mdash; the three things weak PRDs almost always lack: a <em>machine-readable output contract</em>, a <em>controlled online test design</em> (not just offline metrics), and a <em>unit-cost target</em>. Look for those first.</div>
+    </section>
+
+    <section id="tradeoff-scorecard">
+      <h2>The technology-tradeoff scorecard &amp; model / vendor evaluation</h2>
+      <p class="section-sub">The JD asks for the ability to "evaluate technology tradeoffs across <strong>capability, quality, scalability, privacy, security, cost, maintainability, and business value</strong>" and to "compare model, platform, vendor, and implementation tradeoffs." Have this rubric and one worked example ready &mdash; Sunil in particular will push here.</p>
+
+      <h3>The eight-dimension rubric</h3>
+      <div class="table-wrap">
+        <table class="usecase-table">
+          <thead><tr><th>Dimension</th><th>The question</th><th>How you'd score it</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Capability</strong></td><td>Does it do the job at all?</td><td>Run it on <em>your</em> eval set, not the vendor's benchmark &mdash; task-completion / accuracy / NDCG on your golden data.</td></tr>
+            <tr><td><strong>Quality</strong></td><td>How reliably, and with what failure modes?</td><td>Variance across runs, adversarial robustness, slice performance, hallucination/unsafe-action rate.</td></tr>
+            <tr><td><strong>Scalability</strong></td><td>Does it hold at your volume and concurrency?</td><td>Latency and quality at p50/p95/p99 under expected and 3&times; load; throughput ceiling.</td></tr>
+            <tr><td><strong>Privacy</strong></td><td>Where does data go, and can consent/purpose limits be enforced?</td><td>Data residency, retention, training-on-your-data terms, ability to enforce row/column access below the model.</td></tr>
+            <tr><td><strong>Security</strong></td><td>Attack surface and blast radius.</td><td>Prompt-injection resilience, tenant isolation, secrets handling, tool-permission model, audit completeness.</td></tr>
+            <tr><td><strong>Cost</strong></td><td>Total cost of ownership per unit of value.</td><td>Inference $/unit at your volume + serving fleet + storage + egress + the eng cost to build and maintain.</td></tr>
+            <tr><td><strong>Maintainability</strong></td><td>What's the ongoing burden?</td><td>Upgrade cadence and breakage risk, portability (can you switch), operational complexity, on-call load.</td></tr>
+            <tr><td><strong>Business value</strong></td><td>What outcome, and how soon?</td><td>The KPI it moves, the time-to-value, the strategic optionality it opens or closes.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>How to use it:</strong> weight the dimensions to the decision (a customer-facing feature weights privacy/quality; an internal tool weights cost/maintainability), score a shortlist against <em>your</em> data, and bring <em>one</em> recommendation with the named tradeoff you're accepting &mdash; the <strong>STK-01</strong> decision-package discipline, not a feature matrix.</p>
+
+      <h3>Worked example &mdash; run this if asked "how would you choose a foundation model for the 'ask the data' agent"</h3>
+      <div class="scenario">
+        <div class="scenario-eyebrow">Model / vendor evaluation &middot; worked</div>
+        <div class="scenario-answer">
+          <ol>
+            <li><strong>Frame the decision.</strong> This is an internal analytics agent &mdash; weight <em>cost</em>, <em>maintainability</em> and <em>privacy</em> high; <em>latency</em> matters (analysts won't wait); brand-facing quality risk is lower than a customer feature.</li>
+            <li><strong>Build the eval set first.</strong> ~200 real analyst questions against known-good answers from the semantic layer, including ambiguous and out-of-scope ones (the agent must say "I can't answer that confidently").</li>
+            <li><strong>Shortlist 3&ndash;4:</strong> a large frontier model via AWS Bedrock (WBD's preferred cloud), a mid-size model, and an open-weight model self-hosted. Not "the best benchmark model" &mdash; the best on <em>this</em> eval at an acceptable cost.</li>
+            <li><strong>Score:</strong> capability/quality on the eval set; $/query at expected volume; p95 latency; data-handling terms (does the provider train on prompts?); portability (is the prompt/agent layer provider-agnostic so we can switch).</li>
+            <li><strong>Likely outcome:</strong> route &mdash; a mid-size model handles the well-formed 80% cheaply; the frontier model handles the hard/ambiguous tail; the agent orchestration layer stays provider-agnostic so the routing can be re-tuned as prices and models move.</li>
+            <li><strong>The recommendation:</strong> "Model B for the default path, Model A for the fallback, via Bedrock, with a provider-agnostic orchestration layer &mdash; accepting slightly higher integration complexity now for portability and a ~40% lower unit cost than an all-frontier approach. Re-evaluate the routing quarterly."</li>
+          </ol>
+          <div class="tie-evidence">Ties to: <strong>PM-01 / STK-01</strong> (build-vs-buy in the four business cases), Eigenvex's bring-your-own-key inference design, <a href="#cost-finops">FinOps</a>, <a href="#dap-competitors-peers">build/buy/reuse table</a>.</div>
+        </div>
+      </div>
+      <div class="altitude-note">The one-liner that signals seniority: "I don't pick a model, I design a routing policy and keep the layer portable &mdash; because the models and prices will change twice before this capability is a year old."</div>
+    </section>
+
     <section id="ml-systems">
       <h2>ML systems &mdash; model lifecycle, experimentation, evaluation, MLOps, post-launch measurement</h2>
       <p class="section-sub">The JD asks for "strong working knowledge" here, and a data-PM hiring manager will test whether you can reason <em>with</em> data science, not just translate for them. Everything here is grounded in your own evidence &mdash; read it once out loud. If she pushes past this depth, the honest move is "I'd want to learn DAP's actual model stack rather than guess."</p>
@@ -1284,6 +1384,65 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       </ul>
 
       <div class="altitude-note">The honest line if pushed on Databricks specifics: "I built the GCP equivalent end to end &mdash; Cloud Storage lake, BigQuery serving, Dataflow pipelines, quality gates per source, parallel-run cutover. Unity Catalog, Delta/Iceberg time-travel and dbt are a few weeks of ramp. What transfers is the migration-sequencing discipline and the governed-serving-layer standard."</div>
+
+      <h3>Tooling landscape &mdash; name a few, don't pretend hands-on</h3>
+      <p>So the vocabulary is unforced if it comes up: <strong>transformation/modelling</strong> &mdash; dbt, Spark/Databricks notebooks; <strong>orchestration</strong> &mdash; Airflow, Dagster, Databricks Workflows; <strong>semantic/metrics layer</strong> &mdash; dbt Semantic Layer / MetricFlow, Cube, AtScale, LookML; <strong>data quality / observability</strong> &mdash; Great Expectations, dbt tests, Monte Carlo, Soda, Anomalo; <strong>catalog / governance</strong> &mdash; Unity Catalog, DataHub, Collibra; <strong>MLOps</strong> &mdash; MLflow (Databricks-native), a feature store (Databricks / Feast); <strong>activation</strong> &mdash; Hightouch (in place at DAP), Census. <em>Say:</em> "I've used the GCP-native equivalents; I'd adopt the DAP platform defaults rather than bring my own."</p>
+
+      <h3>Data contracts &mdash; the concept to be crisp on</h3>
+      <div class="card">
+        <p style="margin:0">A <strong>data contract</strong> is an explicit, enforced agreement between a data producer and its consumers: the schema, the semantics of each field, the freshness and quality SLAs, the allowed change policy (additive-only within a version; breaking changes get a new version and a migration window), and ownership. It's what turns "a table analysts hope stays stable" into a data <em>product</em>. Enforcement lives at ingestion (schema validation, quality gates) and in CI (a producer's breaking change fails the build, not production). <em>Your bridge:</em> you specified "pipeline transformation logic, data-quality validation rules and access controls at each ingestion point" and ran parallel-run equivalence before every cutover (<strong>PLAT-02</strong>) &mdash; that's a data contract in an earlier vocabulary; the JD's "feature/data products" is this, named.</p>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <h2>The reference architecture &mdash; draw this on the whiteboard</h2>
+      <p class="section-sub">Sunil's recruiting image literally sketches <em>Data Platform &rarr; Agentic AI Platform &rarr; MLOps / LLM agents / autonomous workflows / data lake</em>. A Senior-Staff PM-T should be able to draw the whole thing and narrate where value, cost, risk and reuse live. This is the diagram &mdash; be able to reproduce it from memory.</p>
+
+      <div class="dg">
+        <div class="dg-title">DAP + the Agentic AI Platform &mdash; the layered view</div>
+        <div class="dg-scroll">
+          <figure>
+            <div class="dg-flow" role="img" aria-label="Left to right: sources and events flow into a raw lake on S3 with Iceberg; pipelines transform into a curated layer on Databricks; a semantic and metrics layer defines entities and metrics once; a serving layer feeds four consumers in parallel: BI and dashboards, an ML platform with feature store, model registry and serving, an agentic AI platform with orchestration, tool registry, guardrails and evaluation, and an activation layer via Hightouch. Governance, lineage, access control, observability and cost controls run across every layer.">
+              <div class="dg-node"><span class="t">Sources &amp; events</span><span class="d">playback / QoE, watch, billing, ads, content metadata &mdash; "billions of events"</span></div>
+              <div class="dg-arrow"><span class="al">ingest</span><span class="ag"></span></div>
+              <div class="dg-node"><span class="t">Raw lake</span><span class="d">S3 + Iceberg</span></div>
+              <div class="dg-arrow"><span class="al">transform + DQ</span><span class="ag"></span></div>
+              <div class="dg-node"><span class="t">Curated layer</span><span class="d">Databricks &middot; medallion</span></div>
+              <div class="dg-arrow"><span class="al">define once</span><span class="ag"></span></div>
+              <div class="dg-node accent"><span class="t">Semantic / metrics layer</span><span class="d">entities + metrics, access-aware &mdash; the AI contract</span></div>
+              <div class="dg-arrow"><span class="al">serve</span><span class="ag"></span></div>
+              <div class="dg-node"><span class="t">Serving layer</span><span class="d">one interface, four consumers &rarr;</span></div>
+            </div>
+          </figure>
+        </div>
+        <div class="dg-scroll" style="margin-top:.5rem">
+          <figure>
+            <div class="dg-flow" role="img" aria-label="The serving layer feeds four parallel consumers: BI and dashboards; an ML platform; an agentic AI platform; and an activation layer.">
+              <div class="dg-node muted"><span class="t">1 &middot; BI &amp; self-service analytics</span><span class="d">dashboards, ad-hoc, NL analytics on top of the semantic layer</span></div>
+              <div class="dg-node muted"><span class="t">2 &middot; ML platform</span><span class="d">feature store &middot; model registry (MLflow) &middot; training &middot; serving &middot; monitoring</span></div>
+              <div class="dg-node accent"><span class="t">3 &middot; Agentic AI platform</span><span class="d">orchestration &middot; tool registry &middot; per-stage permission scoping &middot; HITL gates &middot; eval harness &middot; step-level observability &middot; prompt/agent lifecycle mgmt</span></div>
+              <div class="dg-node muted"><span class="t">4 &middot; Activation</span><span class="d">reverse ETL (Hightouch) &rarr; CRM, ad platforms, on-product surfaces; Olli for advertising</span></div>
+            </div>
+          </figure>
+          <figcaption>Running across <em>every</em> layer: <strong>governance, lineage, access control, observability, cost metering</strong>. The Agentic AI Platform is a <em>consumer</em> of the data platform (via the semantic layer), not a separate stack &mdash; and it's also a platform in its own right that other teams build agents on, which is why its guardrail-and-eval harness has to be a shared primitive.</figcaption>
+        </div>
+      </div>
+
+      <h3>Narrating it &mdash; where value, cost, risk and reuse live</h3>
+      <div class="table-wrap">
+        <table class="usecase-table">
+          <thead><tr><th>Layer</th><th>Where the value is</th><th>Where the cost / risk is</th><th>What's reusable</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Ingest + raw lake</strong></td><td>Nothing yet &mdash; it's a cost centre until curated</td><td>Storage &amp; egress; silent schema drift from sources</td><td>The ingestion contract pattern</td></tr>
+            <tr><td><strong>Curated + medallion</strong></td><td>Trustworthy tables analysts stop reconciling by hand</td><td>Pipeline compute; data-quality incidents</td><td>The transformation + DQ-rule framework</td></tr>
+            <tr><td><strong>Semantic / metrics layer</strong></td><td>One definition of every metric; the thing agents and NL analytics safely query</td><td>The hard org work of ratifying definitions; access enforcement must sit here</td><td><strong>Everything downstream reuses it</strong> &mdash; highest-leverage layer</td></tr>
+            <tr><td><strong>ML platform</strong></td><td>Personalisation, forecasting, churn &mdash; measurable business outcomes</td><td>Serving cost; drift; train/serve skew</td><td>Feature store, registry, serving pattern, monitoring framework</td></tr>
+            <tr><td><strong>Agentic AI platform</strong></td><td>Automating data-ops toil; AI-native workflows</td><td>Inference cost blowout; unsafe autonomous actions; un-debuggable behavior</td><td>The orchestration + guardrail + eval + observability harness &mdash; build once, every team's agents inherit it</td></tr>
+            <tr><td><strong>Activation</strong></td><td>Where audience data becomes retention and ad revenue</td><td>Consent/purpose enforcement through to the destination</td><td>The activation output-contract pattern (already solved with Hightouch)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="altitude-note">The sentence that shows you see the whole board: "The semantic layer is the highest-leverage layer because it's the one thing every other consumer &mdash; BI, ML, agents, activation &mdash; depends on for a trustworthy answer; so it's the first platform bet, and the agentic platform's guardrail harness is the second, because after that every team's agent is safe-by-default instead of safe-if-they-remember."</div>
     </section>
 
     <section id="platform-vs-bespoke">
@@ -1344,6 +1503,46 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
         <p style="margin-top:0"><strong>The FinOps discipline, stated as a rule:</strong> every AI capability carries a <strong>unit-cost target</strong> ($/query, $/1000 predictions, $/task) in its value case, set alongside the KPI; model, batching and routing choices are made against that target; and unit cost is reviewed in the same forum as the value metric after launch. A capability that hits its KPI but blows its unit-cost target is a fix-or-sunset conversation, not a success.</p>
         <p style="margin-bottom:0"><strong>The build-buy-reuse test:</strong> is it a differentiator or a commodity? Commodities are bought; differentiators are built; primitives are reused. Foundation models are a commodity; your semantic layer and your eval/guardrail patterns are the differentiator.</p>
       </div>
+    </section>
+
+    <section id="value-sizing">
+      <h2>Value sizing &mdash; a worked estimation you can run live</h2>
+      <p class="section-sub">A Senior-Staff loop often includes a sizing question &mdash; "how would you estimate the value of X" &mdash; to see if you can connect an AI capability to a number without a spreadsheet. Two worked examples. The point is the <em>structure and the assumptions</em>, not precision; say every assumption out loud and flag it as illustrative.</p>
+
+      <div class="scenario">
+        <div class="scenario-eyebrow">Sizing 1 &middot; a personalisation / churn-reduction improvement</div>
+        <div class="scenario-q">"You think a personalisation refresh can reduce churn. How would you size whether it's worth building?"</div>
+        <div class="scenario-answer">
+          <p class="headline" style="font-weight:600;font-size:.95rem;color:var(--ink);margin:0 0 .7rem;padding:.5rem .7rem;background:var(--surface-alt);border-radius:6px;border-left:3px solid var(--accent)">Value = subscriber base &times; monthly churn rate &times; the churn-rate reduction the model can credibly deliver &times; ARPU &times; expected retained months &minus; build &minus; run cost. Then gut-check the reduction assumption hard.</p>
+          <ol>
+            <li><strong>Base:</strong> WBD has ~140M+ global streaming subscribers. Say a target surface/market covers a subset &mdash; illustratively 20M.</li>
+            <li><strong>Churn:</strong> streaming monthly churn is commonly ~3&ndash;6%. Take 4% &rarr; ~800K churning subscribers/month on that 20M.</li>
+            <li><strong>The credible lift:</strong> a personalisation refresh does <em>not</em> move total churn 10% &mdash; a realistic, defensible number is a <strong>0.5&ndash;2% relative reduction in churn on the treated population</strong>, and only if an A/B proves it. Take 1% relative &rarr; ~8,000 subscribers/month retained who'd otherwise have left.</li>
+            <li><strong>Per-subscriber value:</strong> ARPU say $10/month, and a retained subscriber stays an average of, illustratively, 6 more months before churning anyway &rarr; ~$60 lifetime value per save.</li>
+            <li><strong>Annualised:</strong> ~8,000/month &times; 12 &times; $60 &asymp; <strong>~$5.8M/year</strong> of retained revenue &mdash; as an order of magnitude, not a forecast.</li>
+            <li><strong>Costs:</strong> build (a quarter of a small squad), plus run cost (feature compute + scoring inference for 20M users, likely low six figures/year). Net clears the cost comfortably at these assumptions.</li>
+            <li><strong>The real gate:</strong> the whole thing hinges on the 1% relative churn reduction being real. So the recommendation is: <em>fund a controlled A/B to establish the lift on 2&ndash;5% of the base first</em>; only productionise if the A/B clears a pre-agreed bar. Cheap to test, expensive to assume.</li>
+          </ol>
+          <div class="tie-evidence">This is the NBA-engine discipline &mdash; measurement and control structure agreed before build (<strong>INF-03</strong>) &mdash; plus the low/base/high business-case method from the four JPMC products (<strong>STK-01</strong>). Say clearly that no WBD-specific churn or ARPU figure was given, so these are illustrative.</div>
+        </div>
+      </div>
+
+      <div class="scenario">
+        <div class="scenario-eyebrow">Sizing 2 &middot; an agentic data-ops automation</div>
+        <div class="scenario-q">"How would you size the value of the data-quality-triage agent?"</div>
+        <div class="scenario-answer">
+          <p class="headline" style="font-weight:600;font-size:.95rem;color:var(--ink);margin:0 0 .7rem;padding:.5rem .7rem;background:var(--surface-alt);border-radius:6px;border-left:3px solid var(--accent)">Two value streams: engineer hours returned (direct, easy to defend) and downstream decision-quality / incident-cost avoided (larger, harder to attribute). Lead with the first, quantify the second as a range.</p>
+          <ol>
+            <li><strong>Toil returned:</strong> say DAP handles ~N data-quality incidents/week, each costing an on-call engineer ~30&ndash;60 min of diagnosis. The agent cuts diagnosis time ~50&ndash;70% on the cases it handles well. Multiply out &rarr; engineer-hours/year, priced at loaded cost.</li>
+            <li><strong>Faster resolution:</strong> incidents resolved hours sooner &rarr; fewer downstream reports run on stale/bad data, fewer decisions made on it. Quantify as a range with a stated assumption (e.g. "X% of incidents currently reach a business dashboard before they're caught").</li>
+            <li><strong>Costs:</strong> build (the guardrail-and-eval harness is a shared primitive, so amortise it across future agents, not just this one), plus inference cost per incident (bounded &mdash; incident volume is low).</li>
+            <li><strong>The reusability multiplier:</strong> the harness built here is the platform primitive every subsequent data-ops agent inherits &mdash; so the true value case is "this agent + the harness that makes the next five cheaper", which is how you justify building it properly rather than as a one-off.</li>
+          </ol>
+          <div class="tie-evidence">Ties to: <strong>AI-01</strong> (cost-avoidance business case), the <a href="#platform-vs-bespoke">platform-vs-bespoke</a> amortisation logic, <a href="#case-questions">Scenario 7</a>.</div>
+        </div>
+      </div>
+
+      <div class="altitude-note">The seniority signal in a sizing answer: name the <em>one assumption the whole thing hinges on</em> (here, the churn-lift number and the incident volume), and make the recommendation "cheap test before expensive build" rather than a confident forecast.</div>
     </section>
 
     <section id="governance">
@@ -1415,6 +1614,39 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       <h3>7 &middot; AI cost / FinOps for inference</h3>
       <div class="card">
         <p style="margin:0">Covered in <a href="#cost-finops">AI cost, inference &amp; FinOps</a>. Primer version: inference cost = tokens (context + output) &times; price &times; volume, plus retries and orchestration overhead; the levers are model-size routing, caching, context trimming, and batch-vs-real-time. Cloud/data FinOps adds compute (training jobs, serving fleet), storage, and egress. The rule: a unit-cost target in every value case, reviewed post-launch alongside the KPI.</p>
+      </div>
+
+      <h3>8 &middot; Experimentation &amp; causal inference &mdash; the recsys deep-water</h3>
+      <div class="card">
+        <p style="margin-top:0">A media-data hiring manager will go deep here, because "durable business outcomes" means <em>proving</em> the outcome, and recommender A/B tests are famously easy to get wrong.</p>
+        <ul>
+          <li><strong>Why offline metrics mislead:</strong> offline data is shaped by the <em>current</em> recommender (you only see feedback on what was shown) &mdash; so an offline NDCG win can be a feedback-loop artefact. The only reliable read is a controlled online test; use held-out exploration or propensity weighting to make offline evaluation less biased.</li>
+          <li><strong>Recsys A/B pitfalls:</strong> <em>novelty / primacy effects</em> (a new UI or model gets a temporary bump &mdash; run long enough to see the steady state); <em>network / spillover effects</em> (treatment users' behaviour changes what's popular, contaminating control &mdash; cluster-randomise or use switchback designs); <em>metric myopia</em> (optimising CTR or play-rate can degrade completion, retention and catalogue diversity &mdash; always carry a long-term guardrail).</li>
+          <li><strong>North-star vs. proxies:</strong> the north-star for a recommender is a retention/engagement quantity (e.g. incremental engaged days per user, or subscriber retention), <em>not</em> CTR. CTR, play-rate and completion are fast proxies you watch for regressions; retention is what you ship on, measured over weeks.</li>
+          <li><strong>When you can't A/B:</strong> geo experiments, difference-in-differences, synthetic control, or an interrupted time series &mdash; weaker than a randomised test, honest about it.</li>
+          <li><strong>Guardrails against filter bubbles:</strong> explicit diversity / coverage / novelty terms in re-ranking, and an exploration budget (bandits / epsilon) so the recommender keeps learning about the long tail instead of collapsing to the head catalogue.</li>
+        </ul>
+        <p style="margin-bottom:0"><em>Your bridge:</em> on the NBA engine you agreed the <strong>control-group structure and measurement window with the client's commercial team before launch</strong> so attribution was clean (<strong>INF-03</strong>) &mdash; that instinct (define the causal design up front, don't retrofit it) is exactly what this tests. The cash-optimisation engine's 12-month historical backtest at five thresholds (<strong>STK-02</strong>) is the same rigour on a different problem.</p>
+      </div>
+
+      <h3>9 &middot; Ad / audience data &mdash; because WBD's flagship AI is agentic adtech</h3>
+      <div class="card">
+        <p style="margin-top:0">DAP serves Marketing &amp; Ad-Sales enablement, WBD's headline AI programme is agentic adtech on AWS, and Olli is an advertising data platform &mdash; so expect an interlock question.</p>
+        <ul>
+          <li><strong>Ad event data:</strong> impression, viewable-impression, completion, click, conversion logs &mdash; high-volume, and the raw material for targeting, forecasting and measurement.</li>
+          <li><strong>Audience segments:</strong> first-party behavioural + demographic + modelled-propensity segments, activated to ad servers; the currency of CTV advertising as third-party cookies deprecate.</li>
+          <li><strong>Clean rooms:</strong> privacy-preserving environments (e.g. AWS Clean Rooms, Snowflake, LiveRamp) where an advertiser and WBD match audiences and measure outcomes without either exposing raw user data. Central to how Olli-type platforms operate.</li>
+          <li><strong>Measurement &amp; attribution:</strong> last-touch and multi-touch attribution (MTA), marketing-mix modelling (MMM), and &mdash; the rigorous one &mdash; <strong>incrementality</strong> testing (holdout / ghost-ads) to prove an ad actually caused a conversion rather than just preceded it. Same causal-inference discipline as primer 8.</li>
+          <li><strong>Forecasting:</strong> available ad inventory by audience segment and time &mdash; a forecasting-model product; WBD's agentic adtech does "advanced audience forecasting" explicitly.</li>
+        </ul>
+        <p style="margin-bottom:0"><em>The interlock answer:</em> "DAP's job isn't to own adtech &mdash; it's to make sure the adtech programme and the personalisation/analytics work sit on the <em>same</em> semantic layer, identity graph and governance, so an audience segment means one thing whether it's used for a recommendation or an ad. Shared primitives, separate product surfaces." <em>Your bridge:</em> the NBA engine activated interventions through the marketing/CRM stack (<strong>PM-05</strong>); the CMT work covered subscription/billing and audience-signal analytics (<strong>FRAUD-01</strong>).</p>
+      </div>
+
+      <h3>10 &middot; Prompt &amp; agent lifecycle management + AI observability</h3>
+      <div class="card">
+        <p style="margin-top:0">Both named explicitly in the JD. The crisp versions:</p>
+        <p><strong>Prompt &amp; agent lifecycle:</strong> treat prompts and agent configs like code &mdash; versioned in source control, tested against an eval set in CI, promoted through staging&rarr;production, and rolled back on a regression. A change to a prompt is a deploy, with the same gate as a model version. Tooling: prompt registries / eval frameworks (e.g. LangSmith, Braintrust, PromptLayer, Weights &amp; Biases). The platform provides this as a shared capability so every team's agents get lifecycle discipline for free.</p>
+        <p style="margin-bottom:0"><strong>AI observability:</strong> per request, log the full trace &mdash; every prompt, retrieval, tool call, token count, latency, cost, and the decision at each step &mdash; and make it replayable. Plus aggregate signals: quality (user-correction / escalation / thumbs-down rate), drift (input and output distribution shift), cost per task, and unsafe-action rate. Without this you can't debug a bad agent run or defend a decision to a regulator. <em>Your bridge:</em> you built step-level observability and per-stage logging into the Agentic PM Council (<strong>PM-06 / TECH-04</strong>) &mdash; it's the reason the system was trusted enough to adopt org-wide.</p>
       </div>
     </section>
 
@@ -2025,7 +2257,12 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Take a model from experiment to platform capability."</div><p class="qb-a">&#9989; <a href="#case-questions">Scenario 4</a> &mdash; productionise the pattern, not the model.</p></div>
       <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Platform capability or two bespoke tools?"</div><p class="qb-a">&#9989; <a href="#case-questions">Scenario 5</a> + <a href="#platform-vs-bespoke">the decision rule</a>.</p></div>
       <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Design the first agentic capability for data workflows."</div><p class="qb-a">&#9989; <a href="#case-questions">Scenario 7</a> &mdash; data-quality incident triage, propose-only, HITL gate.</p></div>
-      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Launch-readiness checklist for a new model."</div><p class="qb-a">&#9989; <a href="#case-questions">Scenario 6</a> &mdash; PR-AUC is necessary, not sufficient.</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Launch-readiness checklist for a new model."</div><p class="qb-a">&#9989; <a href="#case-questions">Scenario 6</a> + <a href="#prd-toolkit">the launch-readiness checklist</a> &mdash; PR-AUC is necessary, not sufficient.</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Walk me through how you structure an AI PRD" / "here's a PRD &mdash; what's missing?"</div><p class="qb-a">&#9989; <a href="#prd-toolkit">The artifacts section</a> &mdash; the skeleton, and the three things weak PRDs lack: a machine-readable output contract, a controlled online test design, a unit-cost target.</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"How do you compare model / platform / vendor tradeoffs?"</div><p class="qb-a">&#9989; <a href="#tradeoff-scorecard">the eight-dimension rubric</a> + the worked model-choice example &mdash; "I design a routing policy and keep the layer portable, not a one-time model pick."</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"Draw me DAP's data + AI platform architecture."</div><p class="qb-a">&#9989; <a href="#architecture">The reference architecture</a> &mdash; sources &rarr; raw lake (S3/Iceberg) &rarr; curated (Databricks) &rarr; semantic layer &rarr; serving &rarr; four consumers (BI, ML platform, agentic platform, activation); governance across all layers; semantic layer is highest-leverage.</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"How would you size the value of [an AI capability]?"</div><p class="qb-a">&#9989; <a href="#value-sizing">Value sizing</a> &mdash; structure + assumptions out loud, name the one assumption it hinges on, "cheap test before expensive build".</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"How does DAP's AI work interlock with the agentic adtech programme / Olli?"</div><p class="qb-a">&#9989; <a href="#domain-primers">primer 9</a> &mdash; shared semantic layer, identity graph and governance; separate product surfaces. "DAP doesn't own adtech; it makes sure a segment means one thing whether it's for a rec or an ad."</p></div>
 
       <div class="qb-grp">B2 &middot; Prepare these (thin or unwritten)</div>
       <div class="qb-item owe"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;&#9679;</span>"Design a content-tagging / metadata-enrichment capability using GenAI."</div><p class="qb-a"><a href="#domain-primers">Primer 4</a> is the grounding. Walkthrough: define the taxonomy and the downstream consumers (recsys, search, ad targeting) &rarr; a GenAI tagging model with a human-review sample for quality &rarr; eval against a gold-tagged set (precision/recall per tag, tag-drift over catalogue refreshes) &rarr; write tags into the content data product with lineage &rarr; unit-cost target per asset. Platform capability because recsys, search and ad-sales all consume it.</p></div>
@@ -2036,8 +2273,10 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       <div class="qb-item owe"><div class="qb-q"><span class="qb-flags">&#9679;</span>"Real-time vs. batch for a given AI capability &mdash; how do you decide?"</div><p class="qb-a">Real-time only if it blocks a live user or system action and needs a sub-second answer; batch everything else &mdash; the real-time-vs-Tableau split from the anomaly platform, applied to inference and scoring.</p></div>
 
       <div class="qb-grp">B3 &middot; Technical fluency &mdash; rapid-fire</div>
-      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"Define: lakehouse, Iceberg vs. Delta, medallion, semantic layer, feature store, data mesh, reverse ETL, identity resolution, RAG eval, agent observability, PSI, NDCG, train/serve skew, champion/challenger."</div><p class="qb-a">&#9989; all in the <a href="#glossary">glossary</a> and the <a href="#domain-primers">primers</a> &mdash; read those twice so the definitions come out unforced.</p></div>
+      <div class="qb-item"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"Define: lakehouse, Iceberg vs. Delta, medallion, semantic layer, feature store, data mesh, data contract, reverse ETL, identity resolution, RAG eval, agent observability, prompt lifecycle, PSI, NDCG, train/serve skew, champion/challenger, incrementality, clean room, switchback test."</div><p class="qb-a">&#9989; all in the <a href="#glossary">glossary</a> and the <a href="#domain-primers">primers</a> &mdash; read those twice so the definitions come out unforced.</p></div>
       <div class="qb-item owe"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"How does a streaming recommendation system actually work &mdash; candidate gen, ranking, cold start, feedback loops?"</div><p class="qb-a"><strong><a href="#domain-primers">Primer 4</a> &mdash; read it twice.</strong> This is where a media-data hiring manager goes deep and where your NBA-engine experience has to translate into recsys vocabulary.</p></div>
+      <div class="qb-item owe"><div class="qb-q"><span class="qb-flags">&#9679;&#9679;</span>"Why do recommender A/B tests go wrong, and how would you run one properly?"</div><p class="qb-a"><strong><a href="#domain-primers">Primer 8</a> &mdash; read it twice.</strong> Offline metrics mislead (feedback loops); novelty/primacy effects; network/spillover contamination; metric myopia. Ship on retention measured over weeks, not CTR. Your bridge: control structure agreed with the business before launch on the NBA engine (<strong>INF-03</strong>).</p></div>
+      <div class="qb-item owe"><div class="qb-q"><span class="qb-flags">&#9679;</span>"How would you version, test and roll back prompts and agent configs?"</div><p class="qb-a"><a href="#domain-primers">Primer 10</a> &mdash; treat them like code: source-controlled, eval-set-tested in CI, promoted staging&rarr;prod, rolled back on regression; the platform provides this as a shared capability.</p></div>
 
       <div class="qb-cat">C &middot; WBD's own likely questions</div>
 
@@ -2080,6 +2319,23 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
         <span class="gap-label" style="color:var(--ink-faint)">Gap 3 &mdash; Current role is banking; media was 2&ndash;4 years ago</span>
         <p style="margin:0">Handled structurally (media band above Experience on the CV) and narratively (the <a href="#media-to-banking">Media&rarr;Banking&rarr;media</a> answer). Name it once, own it as a deliberate arc, don't relitigate. Recommendations, personalisation, content metadata, audience activation and streaming privacy are things you've shipped against &mdash; the domain isn't the ramp; the stack and the org are.</p>
       </div>
+
+      <div class="gap-block" style="background:var(--surface-alt);border-color:var(--line)">
+        <span class="gap-label" style="color:var(--ink-faint)">Gap 4 &mdash; People-leadership at the "leads senior PMs" bar</span>
+        <p style="margin:0">The nice-to-have names "mentoring senior PMs / PM-Ts and raising product craft across a matrixed org". You managed and mentored a team of 6 consultants/analysts at Accenture and have led PM peers and cross-team delivery at JPMC &mdash; but you haven't formally managed a team of senior PMs. <em>Say it plainly:</em> "I've managed and grown a team of six, and I've led product craft across seven scrum teams and eight consulting programmes without direct authority &mdash; setting the standard for how we screen opportunities, write briefs and run reviews. Formally managing a bench of senior PMs is a step I'm ready for and want; the craft-raising I've been doing for years, and the value-review forum is a natural venue for it." Don't overclaim a management track you don't have.</p>
+      </div>
+
+      <div class="gap-block" style="background:var(--surface-alt);border-color:var(--line)">
+        <span class="gap-label" style="color:var(--ink-faint)">Gap 5 &mdash; Your hard numbers are mostly efficiency, not top-line; and not "billions of events" scale</span>
+        <p style="margin:0">Most of your quantified impact is cost/efficiency (replenishment cycles, application turnaround, manual-review reduction, operational-cost reduction) rather than revenue growth, and your platform scale (16K endpoints, $200B volume, 10+ sources, 5&ndash;10 TB) is enterprise-scale, not streaming "billions of events per day". <em>How to handle it:</em> lead the growth story with the <strong>NBA engine</strong> (subscriber growth and churn reduction &mdash; genuinely top-line, even if qualitative) and frame the cash-optimisation engine's $10M&ndash;50M cost avoidance as <strong>P&amp;L impact</strong>, not "just efficiency". On scale: "I've operated a real-time platform at $200B transaction volume and consolidated a fragmented multi-source estate &mdash; the discipline transfers; the event-volume specifics of a streaming platform are something I'd ramp on with your platform-engineering team." Don't pretend the event-volume experience is there.</p>
+      </div>
+
+      <div class="gap-block" style="background:var(--surface-alt);border-color:var(--line)">
+        <span class="gap-label" style="color:var(--ink-faint)">Gap 6 &mdash; Customer-facing GenAI at scale is self-built / internal, not shipped to millions</span>
+        <p style="margin:0">Your GenAI and agentic work is real and hands-on &mdash; but it's a self-built internal system with org-wide <em>internal</em> adoption, plus open-source projects, not a customer-facing GenAI product serving millions. <em>Say:</em> "I've built the agentic and RAG systems end to end, with the guardrails and evaluation, and scaled one to org-wide adoption &mdash; so I know the architecture and the failure modes from the inside. A customer-facing GenAI feature at streaming scale adds a brand-safety and quality bar I'd want to design against with your governance function, but the platform primitives &mdash; the eval harness, the guardrail pattern, the observability &mdash; are the same, and I've built those."</p>
+      </div>
+
+      <div class="altitude-note">The meta-point for all six gaps: concede once, in the past tense, with the closest real proof point and the ramp plan &mdash; then stop. The ratio to hold is two proof points landed for every gap conceded. A hiring manager who was herself a data PM will respect precise honesty and distrust a candidate with no gaps.</div>
     </section>
 
     <section id="framework">
@@ -2148,6 +2404,18 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
       </ol>
 
       <div class="altitude-note">Notice the shape &mdash; listen &rarr; map &rarr; validate &rarr; small proof &rarr; mechanism &rarr; POV &mdash; is the same as the <a href="#framework">framework</a> and the case-scenario answers. Say that connection: it reads as one coherent operating style, not three plans memorised for the interview.</div>
+
+      <h3>The technical ramp &mdash; what you'd learn in the first 30&ndash;60 days</h3>
+      <p>Have this ready for "how would you get up to speed on our stack" &mdash; it shows you know exactly what the gap is and that it's bounded:</p>
+      <ul>
+        <li><strong>The lakehouse:</strong> how DAP uses Databricks and Iceberg &mdash; the medallion layout, partitioning strategy, Iceberg snapshot/time-travel and schema-evolution practices, Unity Catalog for access and lineage. (You've done the GCP equivalent; this is mapping, not learning from zero.)</li>
+        <li><strong>The data model:</strong> the core entities &mdash; subscriber, household, device, title/content, viewing session, campaign &mdash; and how identity is resolved across them. This is the domain knowledge that makes every AI opportunity concrete.</li>
+        <li><strong>The semantic layer:</strong> whether one exists, which domains it covers, how mature and trusted it is, and how definitions get ratified today.</li>
+        <li><strong>The ML platform:</strong> the feature store, MLflow registry conventions, the serving path and its latency budgets, and how models are currently monitored and recalibrated.</li>
+        <li><strong>The agentic / adtech stack:</strong> what the agentic adtech programme on AWS actually shares with DAP (models, orchestration, guardrails) vs. runs separately.</li>
+        <li><strong>Governance:</strong> the consent/privacy architecture, the AI-governance review process (if one exists), and how data-subject deletion propagates to derived data and training sets.</li>
+        <li><strong>The people:</strong> the DS, platform-engineering, architecture and analytics leads &mdash; the ones you'd pair with, and whose read on "what's actually hard here" you need before you propose anything.</li>
+      </ul>
     </section>
 
     <section id="product-vision">
@@ -2239,6 +2507,38 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
 
       <h3>Cross-functional interfaces the role runs</h3>
       <p>Engineering &amp; architecture (feasibility, reuse, stack) &middot; Data science (model approach, evals) &middot; Analytics (KPIs, the semantic layer's consumers) &middot; TPM / program management (cross-team scheduling, dependencies) &middot; Operations (run, incident response) &middot; Privacy/legal &amp; AI governance (design-time gate) &middot; Finance / FinOps (unit cost) &middot; Senior leadership (portfolio funding, escalations). You've run the PM side of most of these across 7 JPMC teams and across NA/EU client engagements; the newer ones are a dedicated AI-governance function and a FinOps partner.</p>
+    </section>
+
+    <section id="behavioral-map">
+      <h2>Behavioral question &rarr; best story map</h2>
+      <p class="section-sub">Every "tell me about a time" a Senior-Staff loop realistically asks, mapped to the vault story that answers it best and the one line that makes it land. Skim this until no behavioral question can catch you flat. The three <span style="color:var(--warn)">&#9997;</span> rows are the ones you still owe on paper (see <a href="#star-scaffolds">STAR scaffolds</a>).</p>
+      <div class="table-wrap">
+        <table class="usecase-table">
+          <thead><tr><th>If she asks&hellip;</th><th>Lead with</th><th>The line that lands it</th></tr></thead>
+          <tbody>
+            <tr><td>A product you built from scratch / identified an opportunity no one saw</td><td><strong>PM-01 / INF-01</strong> &mdash; 4 AI/ML products, zero mandate</td><td>"No roadmap, no budget line, no brief &mdash; I built four business cases from first principles and got all four MD-funded and shipped."</td></tr>
+            <tr><td>Your biggest impact / proudest work</td><td><strong>PM-05 / INF-03</strong> (media, top-line) or <strong>PM-01</strong> (breadth)</td><td>"A recommendation engine that drove measurable subscriber growth and churn reduction and won CXO recognition &mdash; in this domain."</td></tr>
+            <tr><td>A data platform you delivered</td><td><strong>PM-04 / PLAT-02</strong> &mdash; the GCP data lake</td><td>"10+ acquisition-era sources into one governed, self-serve serving layer &mdash; the exact problem DAP has, at larger scale."</td></tr>
+            <tr><td>Hardest technical decision / deepest technical work</td><td><strong>TECH-01</strong> (API contract) or <strong>TECH-04</strong> (built the agentic + RAG systems)</td><td>"I wrote the API contract and alerting thresholds myself &mdash; engineering built it with no spec revisions."</td></tr>
+            <tr><td>Working with data scientists / making a model usable</td><td><strong>STK-04 / TECH-03</strong> &mdash; the credit model's tiered output</td><td>"The model was strong; the constraint was reviewer trust &mdash; so I built a tiered explainable output and validated it against 50 real cases, iterating twice."</td></tr>
+            <tr><td>Aligning stakeholders who disagreed / no easy right answer</td><td><strong>STK-02 / CON-02</strong> &mdash; the three-way threshold negotiation</td><td>"Ops, finance and strategy wanted incompatible thresholds and there was no arbitrator &mdash; I brought a 12-month backtest showing each their own metric, and proposed a range plus a 90-day review. Unanimous."</td></tr>
+            <tr><td>Influenced without authority / drove change outside your remit</td><td><strong>INF-04</strong> (agentic system adopted org-wide) or <strong>STK-01</strong> (MD sponsorship)</td><td>"Nobody was told to use it &mdash; it spread from my team to the org because it saved people real time and improved on their feedback."</td></tr>
+            <tr><td>Ambiguity / incomplete information</td><td><strong>CON-02</strong> (threshold go-live) or a data-lake cutover call</td><td>"I named the risk I was accepting, went live at the point two of three concerns were met, and built in a 90-day review gate rather than pretend I had certainty."</td></tr>
+            <tr><td>A data-driven decision / changed someone's mind with data</td><td><strong>STK-02</strong> &mdash; the historical backtest</td><td>"Showing each group its own metric side by side turned a positional fight into a decision in one session."</td></tr>
+            <tr><td>Regulated / high-stakes delivery</td><td><strong>PM-02 / STK-03</strong> &mdash; HMDA</td><td>"100% federal compliance across 100,000+ annual records &mdash; I translated the regulation into engineering rules with legal and built a compliance checkpoint at delivery mid-point, not just UAT."</td></tr>
+            <tr><td>Simplified something complex / made a hard call on scope</td><td><strong>PM-03</strong> (one reusable capability vs. point solutions) or <strong>PM-04</strong> (criticality-sequenced migration)</td><td>"I built one monitoring capability across 16,000 endpoints instead of letting every team build its own."</td></tr>
+            <tr><td>Managing a long, multi-team roadmap</td><td><strong>RD-01</strong> (7 teams, quarterly MD reviews) / <strong>RD-02</strong> (18-month ATM roadmap)</td><td>"Two-level roadmap, a live risk log between reviews, so an MD never heard about a problem first in a formal session."</td></tr>
+            <tr><td>Cross-team conflict resolved without escalating</td><td><strong>CON-01</strong> &mdash; ATM modernisation dependencies</td><td>"A shared dependency map and a weekly review; when a team slipped a critical-path piece I negotiated a partial handoff. Zero issues escalated to MD level in 18 months."</td></tr>
+            <tr><td>Developing / mentoring someone <span style="color:var(--warn)">&#9997;</span></td><td>The team of 6 at Accenture, or 2 PMs into agentic testing (<strong>INF-04</strong>)</td><td>Specific starting gap &rarr; what you did &rarr; specific step up. Draft it (<a href="#star-scaffolds">scaffold</a>).</td></tr>
+            <tr><td>A failure / decision you got wrong <span style="color:var(--warn)">&#9997;</span></td><td>A data-lake sequencing/scope call, or an NBA-engine stakeholder read, or a threshold/timing call on a JPMC product</td><td>The wrong call &rarr; the cost &rarr; the 24&ndash;72h containment &rarr; the specific mechanism you changed. Draft it (<a href="#star-scaffolds">scaffold</a>).</td></tr>
+            <tr><td>Disagreement with your manager <span style="color:var(--warn)">&#9997;</span></td><td>A priority, scope, or exec-appetite call &mdash; you vs. your manager, not cross-team</td><td>Disagree with data &rarr; decision &rarr; commit fully &rarr; outcome &amp; reflection. Draft it (<a href="#star-scaffolds">scaffold</a>).</td></tr>
+            <tr><td>Said no to a senior stakeholder</td><td>Scope pushback with an MD sponsor, or declining a client feature that would fracture platform coherence</td><td>"I made the no land by showing the cost of yes in their terms, and offering the smaller thing that met the real need."</td></tr>
+            <tr><td>Received hard feedback</td><td>Pick one real instance</td><td>What it was, that it landed, the one concrete thing you changed. Two sentences.</td></tr>
+            <tr><td>Why this role / why leave a stable role</td><td><a href="#media-to-banking">Media &rarr; Banking &rarr; media again</a></td><td>"A return, not a switch &mdash; the domain I have the deepest roots in, plus the AI/ML product-strategy and agentic depth I spent two years building for it."</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="altitude-note">Notice how few underlying stories this needs &mdash; <strong>PM-01, PM-05, PM-04, STK-02, STK-04, PM-02, RD-01, CON-01, INF-04</strong> plus the three you're drafting. Know those ten cold and you can answer almost any behavioral question by picking the right one and framing it to the question asked.</div>
     </section>
 
     <section id="star-scaffolds">
@@ -2408,6 +2708,11 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
         <li><span class="box"></span>Rehearse the <a href="#media-to-banking">Media &rarr; Banking &rarr; media-again</a> answer &mdash; 60-second version and the longer version &mdash; calm, forward-looking, nothing negative about JPMC.</li>
         <li><span class="box"></span>Be able to tell the NBA engine and the GCP data-lake stories with the <strong>corrected client mapping</strong>, each ending at a business outcome.</li>
         <li><span class="box"></span>Sketch the six-lens screen and the AI-enablement operating loop from memory in under 90 seconds.</li>
+        <li><span class="box"></span>Be able to reproduce the <a href="#prd-toolkit">AI PRD skeleton</a> and the one-page product-brief format from memory, and name the three things weak PRDs lack (output contract, controlled online test, unit-cost target).</li>
+        <li><span class="box"></span>Have the <a href="#tradeoff-scorecard">eight-dimension tradeoff rubric</a> ready and the model/vendor evaluation worked example ("I design a routing policy, not a model pick").</li>
+        <li><span class="box"></span>Be able to <strong>draw the <a href="#architecture">reference architecture</a></strong> on a whiteboard &mdash; sources &rarr; raw lake &rarr; curated &rarr; semantic layer &rarr; serving &rarr; the four consumers (BI, ML platform, agentic platform, activation) with governance across all layers &mdash; and say why the semantic layer is highest-leverage.</li>
+        <li><span class="box"></span>Have one <a href="#value-sizing">value-sizing</a> worked example ready (churn reduction or the data-ops agent) &mdash; structure and assumptions, "cheap test before expensive build".</li>
+        <li><span class="box"></span>Skim the <a href="#behavioral-map">behavioral question &rarr; story map</a> until no "tell me about a time" can catch you flat; know the ten core stories cold.</li>
         <li><span class="box"></span>Sketch the Agentic PM Council pipeline (intake &rarr; research &rarr; draft &rarr; analysis &rarr; HITL gate &rarr; execute) and name every guardrail.</li>
         <li><span class="box"></span>State the platform-vs-bespoke rule in one sentence, with both worked examples (anomaly platform; Agentic PM Council).</li>
         <li><span class="box"></span>Know the DAP stack chain cold: Databricks lakehouse &rarr; S3 + Iceberg &rarr; AWS &rarr; Hightouch (240M profiles) &rarr; Olli &mdash; and the "GCP is the same pattern, few weeks' ramp" line.</li>
@@ -2504,10 +2809,12 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
             <tr><td><strong>Candidate generation</strong></td><td>&mdash;</td><td>The first stage of a recommender &mdash; retrieve a few hundred plausible items from a large catalogue before ranking.</td></tr>
             <tr><td><strong>Champion / challenger</strong></td><td>&mdash;</td><td>A rollout pattern where a new model (challenger) must beat the incumbent (champion) on live traffic before promotion; the prior model is kept hot for rollback.</td></tr>
             <tr><td><strong>Calibration</strong></td><td>&mdash;</td><td>Making a score mean what it says &mdash; a predicted 0.8 should correspond to an observed 80%; required for thresholds to be portable.</td></tr>
+            <tr><td><strong>Clean room</strong></td><td>&mdash;</td><td>A privacy-preserving environment where two parties (e.g. WBD and an advertiser) match audiences and measure outcomes without either exposing raw user data; central to Olli-type advertising platforms.</td></tr>
             <tr><td><strong>Cold start</strong></td><td>&mdash;</td><td>Scoring a new user or new title with no interaction history; fall back to content metadata, popularity priors, or onboarding signals.</td></tr>
             <tr><td><strong>CTR</strong></td><td>Click-Through Rate</td><td>An online recommender proxy metric; useful but dangerous to over-optimise (drives clickbait) &mdash; pair with completion/retention.</td></tr>
             <tr><td><strong>Customer 360</strong></td><td>&mdash;</td><td>A unified view of a customer stitched from device, account and household identifiers; central to personalisation and to Olli.</td></tr>
             <tr><td><strong>DAP</strong></td><td>Data &amp; Audience Platform</td><td>The team in WBD's Data &amp; Analytics org (Global Tech) that builds the pipelines, data lakes and serving infra behind streaming and content &mdash; the hiring team.</td></tr>
+            <tr><td><strong>Data contract</strong></td><td>&mdash;</td><td>An explicit, enforced producer&ndash;consumer agreement on a dataset's schema, field semantics, freshness/quality SLAs, change policy (additive-only within a version) and ownership; what makes a table a data <em>product</em>.</td></tr>
             <tr><td><strong>Data mesh</strong></td><td>&mdash;</td><td>Domain teams own their data products on a shared self-serve platform, with federated computational governance (global policy, local ownership).</td></tr>
             <tr><td><strong>Data product</strong></td><td>&mdash;</td><td>A governed, owned, documented dataset with a schema contract, freshness SLA, quality SLA, lineage and access controls &mdash; treated as a product with consumers.</td></tr>
             <tr><td><strong>Databricks lakehouse</strong></td><td>&mdash;</td><td>DAP's platform &mdash; a data lake with warehouse guarantees (ACID, schema enforcement, time travel) via a table format, plus Spark compute and MLflow.</td></tr>
@@ -2522,6 +2829,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
             <tr><td><strong>HITL</strong></td><td>Human-in-the-Loop</td><td>A mandatory human approval or correction step at defined points &mdash; before irreversible or high-consequence actions; the core agentic guardrail.</td></tr>
             <tr><td><strong>Iceberg</strong></td><td>Apache Iceberg</td><td>DAP's data-lake table format &mdash; ACID transactions, hidden and evolvable partitioning, schema evolution, snapshot isolation / time travel, multi-engine reads.</td></tr>
             <tr><td><strong>Identity resolution</strong></td><td>&mdash;</td><td>Stitching device, account and household identifiers into one profile; the hard part of first-party audience data.</td></tr>
+            <tr><td><strong>Incrementality</strong></td><td>&mdash;</td><td>The rigorous measure of causal effect &mdash; via holdout / ghost-ads &mdash; proving an intervention (an ad, a recommendation) <em>caused</em> an outcome rather than merely preceded it; the honest alternative to last-touch attribution.</td></tr>
             <tr><td><strong>Lakehouse</strong></td><td>&mdash;</td><td>Object storage holding open-format files made to behave like a warehouse (ACID, schema, time travel) via a table format.</td></tr>
             <tr><td><strong>Label latency</strong></td><td>&mdash;</td><td>Outcome labels (churn, conversion) arrive weeks later, so live model metrics are provisional until a maturity window closes.</td></tr>
             <tr><td><strong>MAP@k / MAPE</strong></td><td>Mean Average Precision at k / Mean Absolute Percentage Error</td><td>Ranking-quality metric (MAP@k) and a forecast-accuracy metric (MAPE).</td></tr>
@@ -2533,6 +2841,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
             <tr><td><strong>Olli</strong></td><td>&mdash;</td><td>WBD's first-party data platform for advertising / converged audience solutions &mdash; draws on 100M+ US households and 700M+ devices.</td></tr>
             <tr><td><strong>PR-AUC</strong></td><td>Precision-Recall Area Under Curve</td><td>Preferred over ROC-AUC when positives are rare (churn, fraud, anomalies).</td></tr>
             <tr><td><strong>PRD</strong></td><td>Product Requirements Document</td><td>For AI: includes model/agent behaviour requirements, evaluation criteria and launch-readiness requirements &mdash; a named JD deliverable.</td></tr>
+            <tr><td><strong>Prompt / agent lifecycle mgmt</strong></td><td>&mdash;</td><td>Treating prompts and agent configs like code &mdash; versioned, eval-tested in CI, promoted staging&rarr;production, rolled back on a regression; provided as a shared platform capability.</td></tr>
             <tr><td><strong>PSI</strong></td><td>Population Stability Index</td><td>Detects feature drift &mdash; whether the input distribution has shifted; often fixable by re-thresholding, no retrain.</td></tr>
             <tr><td><strong>QoE</strong></td><td>Quality of Experience</td><td>Playback telemetry &mdash; start time, buffering, bitrate, errors, exits; a large share of streaming "billions of events".</td></tr>
             <tr><td><strong>RAG</strong></td><td>Retrieval-Augmented Generation</td><td>Retrieve relevant context from a store, then generate grounded in it &mdash; reduces hallucination, keeps answers current without retraining.</td></tr>
@@ -2540,6 +2849,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
             <tr><td><strong>Semantic layer / metrics layer</strong></td><td>&mdash;</td><td>Governed definitions of metrics and entities, encoded once (join logic, filters, grain), so every dashboard, query and agent returns the same number &mdash; the AI contract layer.</td></tr>
             <tr><td><strong>Serving layer</strong></td><td>&mdash;</td><td>The consumption surface on top of curated data &mdash; BI, ML features, agents, activation &mdash; with access and cost controls.</td></tr>
             <tr><td><strong>Shadow / canary deployment</strong></td><td>&mdash;</td><td>Run a new model against live traffic with decisions inert (shadow), then on 1&ndash;5% of real decisions (canary), before full promotion.</td></tr>
+            <tr><td><strong>Switchback test</strong></td><td>&mdash;</td><td>An experiment that randomises treatment over time windows rather than by user &mdash; used when user-level randomisation is contaminated by network / spillover effects (common in recommenders and marketplaces).</td></tr>
             <tr><td><strong>Six-lens screen</strong></td><td>&mdash;</td><td>The JD's opportunity-evaluation lenses &mdash; value, feasibility, cost, data readiness, governance, reuse &mdash; verbatim how the four JPMC AI/ML products were screened.</td></tr>
             <tr><td><strong>Train/serve skew</strong></td><td>&mdash;</td><td>A feature computed differently in production than in training &mdash; the classic silent cause of a model underperforming live; a feature store fixes it.</td></tr>
             <tr><td><strong>Unit cost</strong></td><td>&mdash;</td><td>Cost per unit of value from an AI capability &mdash; $/query, $/1000 predictions, $/task &mdash; a target set in the value case and reviewed post-launch.</td></tr>
@@ -2552,7 +2862,7 @@ footer{ grid-column:1/-1; border-top:1px solid var(--line); padding-top:1.2rem; 
 
   </main>
 
-  <footer>Prepared 2 Sep 2026 for the WBD Senior Staff PM-T (Data &amp; Audience Platform) 1:1 with Lynne Drewer, Wed 9 Sep 2026, 7:00 PM IST. Built from the submitted CV, <code>career_vault.md</code>, and the WBD-tailored <code>cv-optimised.md</code> &mdash; no metrics beyond those source documents; media-engagement impact is qualitative because no audience, subscriber or event-volume figure was supplied. Client names are anonymised to type. The two Accenture media items' client-type labels are corrected here vs. the submitted CV (NBA engine = global news org; data-lake consolidation = UK broadcaster/streaming). WBD, DAP-stack and market facts were researched via web search on 2 Sep 2026 and are cited inline; interviewer backgrounds are assembled from public search results and must be verified against the individuals' actual profiles. Interview date assumes "Wednesday next week" = 9 Sep 2026 &mdash; adjust the study plan if different.</footer>
+  <footer>Prepared 2 Sep 2026 for the WBD Senior Staff PM-T (Data &amp; Audience Platform) 1:1 with Lynne Drewer, Wed 9 Sep 2026, 7:00 PM IST. Audited and expanded 3 Sep 2026 (a Senior-Staff-PM completeness pass): added the PRD / brief / eval / launch-readiness artifacts, the eight-dimension technology-tradeoff scorecard and a model/vendor evaluation, the full reference-architecture diagram, two worked value-sizing examples, primers on experimentation &amp; causal inference / ad &amp; audience data / prompt-and-agent lifecycle &amp; observability, a data-contracts and tooling note, a behavioral-question&rarr;story map, three further honest gaps (people-leadership bar, efficiency-vs-top-line metrics and event-scale, customer-facing GenAI), and a technical-ramp checklist. Built from the submitted CV, <code>career_vault.md</code>, and the WBD-tailored <code>cv-optimised.md</code> &mdash; no metrics beyond those source documents; media-engagement impact is qualitative because no audience, subscriber or event-volume figure was supplied; the value-sizing figures are explicitly illustrative. Client names are anonymised to type. The two Accenture media items' client-type labels are corrected here vs. the submitted CV (NBA engine = global news org; data-lake consolidation = UK broadcaster/streaming). WBD, DAP-stack and market facts were researched via web search on 2 Sep 2026 and are cited inline; interviewer backgrounds are assembled from public search results and must be verified against the individuals' actual profiles. Interview date assumes "Wednesday next week" = 9 Sep 2026 &mdash; adjust the study plan if different.</footer>
 
 </div>
 
